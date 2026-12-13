@@ -5,155 +5,219 @@
 
 <div align="left">
 
-[![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)](https://en.cppreference.com/w/c)
-[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Pascal](https://img.shields.io/badge/Pascal-E3A324?style=flat-square&logoColor=white)](https://www.freepascal.org/)
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
-[![Открыт к предложениям](https://img.shields.io/badge/Статус-открыт_к_предложениям-2EA043?style=flat-square)](#связаться-со-мной)
+[![Go Developer](https://img.shields.io/badge/Go_Backend_Developer-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
+[![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624)](https://www.kernel.org/)
+[![Neovim](https://img.shields.io/badge/Neovim-161B22?style=for-the-badge&logo=neovim&logoColor=57A143)](https://neovim.io/)
+
+[![Статус](https://img.shields.io/badge/Статус-открыт_к_предложениям-2EA043?style=flat-square)](#связаться-со-мной)
 
 </div>
 
-❤️ **Разработчик | C · Pascal · C++ · Go**
+🐹 **Go Backend Developer**
 
-💻 Интересуюсь системным программированием и разработкой производительных приложений.
+💻 Основное направление — разработка серверных приложений на Go.
 
-⚙️ Изучаю низкоуровневое программирование, управление памятью и устройство операционных систем.
+⚙️ Имею фундаментальную базу программирования на C, C++ и Pascal.
 
-🧠 Развиваю знания в области алгоритмов и структур данных.
+🧠 Интересуюсь алгоритмами, структурами данных и архитектурой программного обеспечения.
 
-🐹 Изучаю возможности Go для создания серверных приложений и конкурентных систем.
+🚀 Изучаю конкурентное программирование, сетевое взаимодействие и высоконагруженные системы.
 
-🐧 Интересуюсь Linux, терминальными инструментами и автоматизацией.
+📚 Полностью прочитал трёхтомник Андрея Столярова «Программирование: введение в профессию».
 
-⚡ Стремлюсь писать эффективный, надёжный и понятный код.
+🐧 Linux и Neovim — моя среда разработки.
 
 ---
 
 ## Обо мне
 
-```cpp
-#include <string>
-#include <vector>
+```go
+package main
 
-struct Developer {
-    std::string name = "Semen";
-    std::string username = "SemenMS";
+type Developer struct {
+    Name       string
+    Username   string
+    Role       string
+    Languages  []string
+    Interests  []string
+    OS         string
+    Editor     string
+}
 
-    std::vector<std::string> languages = {
+var me = Developer{
+    Name:     "Semen",
+    Username: "SemenMS",
+    Role:     "Go Backend Developer",
+
+    Languages: []string{
+        "Go",
         "C",
-        "Pascal",
         "C++",
-        "Go"
-    };
+        "Pascal",
+    },
 
-    std::vector<std::string> interests = {
+    Interests: []string{
+        "Backend Development",
         "Systems Programming",
-        "Algorithms & Data Structures",
-        "Memory Management",
         "Concurrency",
-        "Linux"
-    };
+        "Algorithms",
+        "Computer Science",
+    },
 
-    std::string goal() const {
-        return "Build reliable and efficient software";
-    }
-};
+    OS:     "Linux",
+    Editor: "Neovim",
+}
 ```
 
-Мне нравится понимать, как программное обеспечение работает изнутри: от организации памяти и выполнения инструкций до архитектуры сложных приложений.
+Я рассматриваю программирование не просто как владение языками и инструментами, а как инженерную дисциплину, требующую понимания фундаментальных принципов работы вычислительных систем.
 
-Интересуюсь как низкоуровневой разработкой, так и созданием современных программных продуктов.
+Моё основное направление — бэкенд-разработка на Go. Знания C, C++ и Pascal помогают мне лучше понимать устройство программ, работу с памятью, алгоритмы и особенности выполнения кода.
 
 В разработке для меня особенно важны:
 
-- чистый и читаемый код;
-- эффективные алгоритмы;
-- грамотное управление памятью;
-- производительность приложений;
+- простота и читаемость кода;
+- понимание внутренних механизмов;
+- эффективное использование ресурсов;
 - надёжность программного обеспечения;
-- понимание фундаментальных принципов программирования;
+- грамотное проектирование архитектуры;
+- обоснованность технических решений;
 - постоянное профессиональное развитие.
 
 ---
 
 ## Технологии
 
+### Основной язык
+
 <div align="left">
 
-### Языки программирования
-
-<img src="https://skillicons.dev/icons?i=c,cpp,go&theme=dark" alt="C, C++ и Go" />
-
-<img height="48" src="https://img.shields.io/badge/Pascal-E3A324?style=for-the-badge&logoColor=white" alt="Pascal" />
-
-### Среда разработки и инструменты
-
-<img src="https://skillicons.dev/icons?i=linux,git,github,neovim,vim,bash&theme=dark" alt="Инструменты разработки" />
-
-### Направления разработки
-
-![System Programming](https://img.shields.io/badge/System_Programming-161B22?style=for-the-badge)
-![Algorithms](https://img.shields.io/badge/Algorithms-161B22?style=for-the-badge)
-![Memory Management](https://img.shields.io/badge/Memory_Management-161B22?style=for-the-badge)
-![Concurrency](https://img.shields.io/badge/Concurrency-161B22?style=for-the-badge)
-![CLI](https://img.shields.io/badge/CLI_Development-161B22?style=for-the-badge)
+<img height="65" src="https://skillicons.dev/icons?i=go&theme=dark" alt="Go" />
 
 </div>
 
+![Backend](https://img.shields.io/badge/Backend_Development-00ADD8?style=flat-square)
+![Concurrency](https://img.shields.io/badge/Concurrency-00ADD8?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-00ADD8?style=flat-square)
+![Networking](https://img.shields.io/badge/Networking-00ADD8?style=flat-square)
+
+### Фундаментальные языки
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=c,cpp&theme=dark" alt="C и C++" />
+
+<img height="48" src="https://img.shields.io/badge/Pascal-E3A324?style=for-the-badge&logoColor=white" alt="Pascal" />
+
+</div>
+
+### Среда разработки и инструменты
+
+<img src="https://skillicons.dev/icons?i=linux,neovim,bash,git,github&theme=dark" alt="Инструменты разработки" />
+
 ---
 
-## Языки и направления
+## Основное направление — Go
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### C
+### 🐹 Backend Development
 
-- низкоуровневое программирование;
-- указатели и работа с памятью;
-- структуры данных;
-- системное программирование;
-- эффективные алгоритмы.
+- разработка серверных приложений;
+- проектирование REST API;
+- HTTP-серверы;
+- работа с JSON;
+- обработка ошибок;
+- архитектура приложений.
 
 </td>
 <td width="50%" valign="top">
 
-### C++
+### ⚡ Concurrency
 
-- объектно-ориентированное программирование;
-- стандартная библиотека STL;
-- шаблоны;
-- управление ресурсами и RAII;
-- производительные приложения.
+- горутины;
+- каналы;
+- пакет sync;
+- контекст выполнения;
+- синхронизация;
+- конкурентная обработка данных.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Pascal
+### ⚙️ Systems & Networking
 
-- процедурное программирование;
-- алгоритмические задачи;
-- структурное программирование;
-- работа с массивами и записями;
-- математические вычисления.
+- сетевое программирование;
+- TCP/IP;
+- взаимодействие процессов;
+- работа с файловой системой;
+- консольные приложения;
+- автоматизация.
 
 </td>
 <td width="50%" valign="top">
 
-### Go
+### 🧪 Software Engineering
 
-- серверная разработка;
-- горутины и каналы;
-- конкурентное программирование;
-- сетевые приложения;
-- консольные утилиты.
+- модульное тестирование;
+- бенчмарки;
+- профилирование;
+- управление зависимостями;
+- оптимизация производительности;
+- поддерживаемость кода.
 
 </td>
 </tr>
 </table>
+
+---
+
+## Фундаментальная подготовка
+
+Знания других языков программирования позволяют мне смотреть на разработку глубже, не ограничиваясь возможностями одного языка.
+
+| Язык | Направления |
+|:---|:---|
+| **C** | Указатели, память, структуры данных, низкоуровневое программирование |
+| **C++** | ООП, STL, шаблоны, RAII, управление ресурсами |
+| **Pascal** | Алгоритмы, процедурное и структурное программирование |
+| **Go** | Бэкенд, конкурентность, сетевые приложения и серверные системы |
+
+---
+
+## Техническая литература
+
+Считаю фундаментальное образование важной частью профессионального развития разработчика.
+
+### 📚 Андрей Столяров — «Программирование: введение в профессию»
+
+![Статус](https://img.shields.io/badge/Статус-полностью_прочитано-2EA043?style=flat-square)
+![Тома](https://img.shields.io/badge/Тома-3%2F3-00ADD8?style=flat-square)
+
+| Том | Статус |
+|:---|:---:|
+| Том I | ✅ Прочитан |
+| Том II | ✅ Прочитан |
+| Том III | ✅ Прочитан |
+
+Трёхтомник стал важной частью моей фундаментальной подготовки в программировании.
+
+Особенно ценю его подход к изучению профессии: понимание принципов работы компьютера, языков программирования и программных систем вместо простого запоминания синтаксиса и использования готовых инструментов.
+
+**Основные направления фундаментальной подготовки:**
+
+- алгоритмы и структуры данных;
+- процедурное и структурное программирование;
+- устройство вычислительных систем;
+- управление памятью;
+- принципы работы операционных систем;
+- системное программирование;
+- культура написания программного кода.
+
+[![Сайт автора](https://img.shields.io/badge/Сайт_Андрея_Столярова-161B22?style=for-the-badge&logo=bookstack&logoColor=white)](http://www.stolyarov.info/)
 
 ---
 
@@ -169,16 +233,15 @@ struct Developer {
 
 **Основные направления:**
 
-- проектирование архитектуры;
-- реализация алгоритмов;
-- работа с памятью;
+- разработка серверной части;
+- проектирование API;
 - обработка данных;
-- оптимизация производительности;
+- конкурентное программирование;
 - тестирование.
 
 **Технологии**
 
-`C` `C++`
+`Go`
 
 <br />
 
@@ -187,22 +250,21 @@ struct Developer {
 </td>
 <td width="50%" valign="top">
 
-### ⚡ НАЗВАНИЕ ВТОРОГО ПРОЕКТА
+### ⚙️ НАЗВАНИЕ ВТОРОГО ПРОЕКТА
 
 Краткое описание проекта и его функциональности.
 
 **Основные направления:**
 
-- модульная архитектура;
-- конкурентное программирование;
+- системное программирование;
+- реализация алгоритмов;
+- работа с ресурсами;
 - обработка ошибок;
-- работа с данными;
-- тестирование;
 - оптимизация.
 
 **Технологии**
 
-`Go`
+`Go` `C` `C++`
 
 <br />
 
@@ -219,11 +281,11 @@ struct Developer {
 <div align="center">
 
 <a href="https://github.com/SemenMS/НАЗВАНИЕ_РЕПОЗИТОРИЯ_1">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=SemenMS&repo=НАЗВАНИЕ_РЕПОЗИТОРИЯ_1&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=7B2CBF" alt="Первый проект" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=SemenMS&repo=НАЗВАНИЕ_РЕПОЗИТОРИЯ_1&hide_border=true&bg_color=0D1117&title_color=00ADD8&text_color=C9D1D9&icon_color=00ADD8" alt="Первый проект" />
 </a>
 
 <a href="https://github.com/SemenMS/НАЗВАНИЕ_РЕПОЗИТОРИЯ_2">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=SemenMS&repo=НАЗВАНИЕ_РЕПОЗИТОРИЯ_2&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=00B4D8" alt="Второй проект" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=SemenMS&repo=НАЗВАНИЕ_РЕПОЗИТОРИЯ_2&hide_border=true&bg_color=0D1117&title_color=00ADD8&text_color=C9D1D9&icon_color=00ADD8" alt="Второй проект" />
 </a>
 
 </div>
@@ -234,63 +296,76 @@ struct Developer {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SemenMS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=7B2CBF&locale=ru" alt="Статистика профиля" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SemenMS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00ADD8&text_color=C9D1D9&icon_color=00ADD8&locale=ru" alt="Статистика профиля" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SemenMS&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&locale=ru" alt="Используемые языки" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SemenMS&layout=compact&hide_border=true&bg_color=0D1117&title_color=00ADD8&text_color=C9D1D9&locale=ru" alt="Используемые языки" />
 
 <br />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=SemenMS&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7B2CBF&fire=00B4D8&currStreakLabel=58A6FF" alt="Серия активности GitHub" />
+<img width="70%" src="https://streak-stats.demolab.com?user=SemenMS&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8" alt="Активность GitHub" />
 
 </div>
 
-> Статистика языков показывает состав опубликованных репозиториев, а не полный уровень владения технологиями.
+> Статистика языков отражает состав опубликованных репозиториев, а не уровень владения технологиями.
 
 ---
 
 ## Сейчас изучаю
 
 ```yaml
-languages:
-  - C
-  - Pascal
-  - C++
-  - Go
+developer:
+  name: Semen
+  specialization: Go Backend Development
+  primary_language: Go
 
-currently_learning:
-  - Low-level programming
-  - Operating systems
-  - Computer architecture
-  - Algorithms and data structures
-  - Memory management
-  - Multithreading and concurrency
-  - Network programming
-  - Software optimization
+  foundation:
+    - C
+    - C++
+    - Pascal
 
-environment:
-  os: Linux
-  editor: Neovim
+  currently_learning:
+    - Go Internals
+    - Backend Architecture
+    - Concurrent Programming
+    - Network Programming
+    - Distributed Systems
+    - Database Internals
+    - Highload Systems
+    - Performance Optimization
 
-goals:
-  - Become a skilled software engineer
-  - Understand how computers work
-  - Build reliable and efficient software
-  - Contribute to open-source projects
+  environment:
+    os: Linux
+    editor: Neovim
+
+  education:
+    book: "Программирование: введение в профессию"
+    author: "Андрей Столяров"
+    volumes_completed: 3
+    total_volumes: 3
+    status: completed
+
+  goal:
+    - Become a professional Go developer
+    - Build reliable backend systems
+    - Understand technology beyond abstractions
+    - Contribute to open-source software
 ```
 
 ---
 
-## Моя философия разработки
+## Философия разработки
 
 <div align="center">
 
-**Understand. Build. Optimize. Repeat.**
+### Simplicity. Reliability. Understanding.
 
-*Понимать. Создавать. Оптимизировать. Повторять.*
+*Простота. Надёжность. Понимание.*
 
 </div>
 
-Хороший код — это не только решение поставленной задачи, но и понимание того, почему это решение работает, какие ресурсы использует и как его можно улучшить.
+Для меня важно не просто написать работающую программу, но и понимать, почему она работает, как устроена изнутри и какие ресурсы использует.
+
+Я стремлюсь развиваться как инженер, способный самостоятельно анализировать задачи, принимать технические решения и создавать надёжное программное обеспечение.
 
 ---
 
@@ -307,10 +382,10 @@ goals:
 
 **Спасибо, что заглянули в мой профиль!**
 
-<img src="https://komarev.com/ghpvc/?username=SemenMS&style=flat-square&color=7B2CBF&label=Просмотры+профиля" alt="Просмотры профиля" />
+<img src="https://komarev.com/ghpvc/?username=SemenMS&style=flat-square&color=00ADD8&label=Просмотры+профиля" alt="Просмотры профиля" />
 
 <br /><br />
 
-<code>while (alive) { learn(); code(); improve(); }</code>
+<code>for { learn(); build(); improve() }</code>
 
 </div>
