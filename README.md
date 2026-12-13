@@ -1,60 +1,78 @@
+
 <!-- Краткая информация -->
 
 # Привет, я Семён 👋
 
 <div align="left">
 
-[![Java-разработчик](https://img.shields.io/badge/Java-разработчик-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://github.com/SemenMS)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)](https://en.cppreference.com/w/c)
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Pascal](https://img.shields.io/badge/Pascal-E3A324?style=flat-square&logoColor=white)](https://www.freepascal.org/)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
 [![Открыт к предложениям](https://img.shields.io/badge/Статус-открыт_к_предложениям-2EA043?style=flat-square)](#связаться-со-мной)
 
 </div>
 
-❤️ **Java-бэкенд разработчик**
+❤️ **Разработчик | C · Pascal · C++ · Go**
 
-💻 Создаю серверные приложения, REST API и сервисы на Spring Boot.
+💻 Интересуюсь системным программированием и разработкой производительных приложений.
 
-🌱 Изучаю архитектуру приложений, многопоточность и высоконагруженные системы.
+⚙️ Изучаю низкоуровневое программирование, управление памятью и устройство операционных систем.
 
-🧪 Пишу понятный код и покрываю важную бизнес-логику тестами.
+🧠 Развиваю знания в области алгоритмов и структур данных.
 
-🐳 Использую Docker для удобного запуска и развёртывания приложений.
+🐹 Изучаю возможности Go для создания серверных приложений и конкурентных систем.
 
-⚡ Стремлюсь создавать системы, которые легко поддерживать и развивать.
+🐧 Интересуюсь Linux, терминальными инструментами и автоматизацией.
+
+⚡ Стремлюсь писать эффективный, надёжный и понятный код.
 
 ---
 
 ## Обо мне
 
-```java
-public final class Semen {
+```cpp
+#include <string>
+#include <vector>
 
-    private final String направление = "Java-бэкенд разработка";
+struct Developer {
+    std::string name = "Semen";
+    std::string username = "SemenMS";
 
-    private final List<String> технологии = List.of(
-        "Java",
-        "Spring Boot",
-        "PostgreSQL",
-        "Hibernate",
-        "Docker"
-    );
+    std::vector<std::string> languages = {
+        "C",
+        "Pascal",
+        "C++",
+        "Go"
+    };
 
-    public String главнаяЦель() {
-        return "Создавать надёжные и полезные программные продукты";
+    std::vector<std::string> interests = {
+        "Systems Programming",
+        "Algorithms & Data Structures",
+        "Memory Management",
+        "Concurrency",
+        "Linux"
+    };
+
+    std::string goal() const {
+        return "Build reliable and efficient software";
     }
-}
+};
 ```
 
-Мне нравится разбираться в сложных задачах, проектировать структуру приложений и находить решения, которые остаются понятными даже после развития проекта.
+Мне нравится понимать, как программное обеспечение работает изнутри: от организации памяти и выполнения инструкций до архитектуры сложных приложений.
+
+Интересуюсь как низкоуровневой разработкой, так и созданием современных программных продуктов.
 
 В разработке для меня особенно важны:
 
-- понятная архитектура;
 - чистый и читаемый код;
-- корректная работа с данными;
-- автоматическое тестирование;
-- безопасность и надёжность;
-- ответственность за результат.
+- эффективные алгоритмы;
+- грамотное управление памятью;
+- производительность приложений;
+- надёжность программного обеспечения;
+- понимание фундаментальных принципов программирования;
+- постоянное профессиональное развитие.
 
 ---
 
@@ -62,19 +80,80 @@ public final class Semen {
 
 <div align="left">
 
-### Серверная разработка
+### Языки программирования
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,gradle&theme=dark" alt="Java, Spring, Hibernate, Maven и Gradle" />
+<img src="https://skillicons.dev/icons?i=c,cpp,go&theme=dark" alt="C, C++ и Go" />
 
-### Базы данных и обмен сообщениями
+<img height="48" src="https://img.shields.io/badge/Pascal-E3A324?style=for-the-badge&logoColor=white" alt="Pascal" />
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,kafka&theme=dark" alt="PostgreSQL, MySQL, Redis и Kafka" />
+### Среда разработки и инструменты
 
-### Инструменты
+<img src="https://skillicons.dev/icons?i=linux,git,github,neovim,vim,bash&theme=dark" alt="Инструменты разработки" />
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,idea,postman&theme=dark" alt="Инструменты разработки" />
+### Направления разработки
+
+![System Programming](https://img.shields.io/badge/System_Programming-161B22?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-161B22?style=for-the-badge)
+![Memory Management](https://img.shields.io/badge/Memory_Management-161B22?style=for-the-badge)
+![Concurrency](https://img.shields.io/badge/Concurrency-161B22?style=for-the-badge)
+![CLI](https://img.shields.io/badge/CLI_Development-161B22?style=for-the-badge)
 
 </div>
+
+---
+
+## Языки и направления
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### C
+
+- низкоуровневое программирование;
+- указатели и работа с памятью;
+- структуры данных;
+- системное программирование;
+- эффективные алгоритмы.
+
+</td>
+<td width="50%" valign="top">
+
+### C++
+
+- объектно-ориентированное программирование;
+- стандартная библиотека STL;
+- шаблоны;
+- управление ресурсами и RAII;
+- производительные приложения.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Pascal
+
+- процедурное программирование;
+- алгоритмические задачи;
+- структурное программирование;
+- работа с массивами и записями;
+- математические вычисления.
+
+</td>
+<td width="50%" valign="top">
+
+### Go
+
+- серверная разработка;
+- горутины и каналы;
+- конкурентное программирование;
+- сетевые приложения;
+- консольные утилиты.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -86,20 +165,20 @@ public final class Semen {
 
 ### 🚀 НАЗВАНИЕ ПЕРВОГО ПРОЕКТА
 
-Краткое описание проекта и задачи, которую он решает.
+Краткое описание проекта, его назначения и архитектуры.
 
-**Что реализовано:**
+**Основные направления:**
 
-- REST API;
-- авторизация пользователей;
-- работа с PostgreSQL;
-- обработка ошибок;
-- автоматические тесты;
-- запуск через Docker.
+- проектирование архитектуры;
+- реализация алгоритмов;
+- работа с памятью;
+- обработка данных;
+- оптимизация производительности;
+- тестирование.
 
 **Технологии**
 
-`Java` `Spring Boot` `PostgreSQL` `Docker`
+`C` `C++`
 
 <br />
 
@@ -110,20 +189,20 @@ public final class Semen {
 
 ### ⚡ НАЗВАНИЕ ВТОРОГО ПРОЕКТА
 
-Краткое описание проекта и твоего личного вклада.
+Краткое описание проекта и его функциональности.
 
-**Что реализовано:**
+**Основные направления:**
 
 - модульная архитектура;
-- кэширование данных;
-- интеграция внешнего API;
-- журналирование;
-- интеграционные тесты;
-- автоматическая сборка.
+- конкурентное программирование;
+- обработка ошибок;
+- работа с данными;
+- тестирование;
+- оптимизация.
 
 **Технологии**
 
-`Java` `Spring Boot` `Redis` `PostgreSQL`
+`Go`
 
 <br />
 
@@ -159,6 +238,10 @@ public final class Semen {
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SemenMS&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&locale=ru" alt="Используемые языки" />
 
+<br />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=SemenMS&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7B2CBF&fire=00B4D8&currStreakLabel=58A6FF" alt="Серия активности GitHub" />
+
 </div>
 
 > Статистика языков показывает состав опубликованных репозиториев, а не полный уровень владения технологиями.
@@ -168,19 +251,46 @@ public final class Semen {
 ## Сейчас изучаю
 
 ```yaml
-направления:
-  - архитектура серверных приложений
-  - многопоточность в Java
-  - микросервисное взаимодействие
-  - производительность баз данных
-  - автоматическое тестирование
-  - контейнеризация приложений
+languages:
+  - C
+  - Pascal
+  - C++
+  - Go
 
-цель:
-  - развиваться как Java-разработчик
-  - создавать полезные продукты
-  - работать в сильной команде
+currently_learning:
+  - Low-level programming
+  - Operating systems
+  - Computer architecture
+  - Algorithms and data structures
+  - Memory management
+  - Multithreading and concurrency
+  - Network programming
+  - Software optimization
+
+environment:
+  os: Linux
+  editor: Neovim
+
+goals:
+  - Become a skilled software engineer
+  - Understand how computers work
+  - Build reliable and efficient software
+  - Contribute to open-source projects
 ```
+
+---
+
+## Моя философия разработки
+
+<div align="center">
+
+**Understand. Build. Optimize. Repeat.**
+
+*Понимать. Создавать. Оптимизировать. Повторять.*
+
+</div>
+
+Хороший код — это не только решение поставленной задачи, но и понимание того, почему это решение работает, какие ресурсы использует и как его можно улучшить.
 
 ---
 
@@ -198,5 +308,9 @@ public final class Semen {
 **Спасибо, что заглянули в мой профиль!**
 
 <img src="https://komarev.com/ghpvc/?username=SemenMS&style=flat-square&color=7B2CBF&label=Просмотры+профиля" alt="Просмотры профиля" />
+
+<br /><br />
+
+<code>while (alive) { learn(); code(); improve(); }</code>
 
 </div>
