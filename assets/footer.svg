@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="47" viewBox="0 0 780 47" role="img" aria-labelledby="title">
+  <title id="title">Beyond Abstractions</title>
+  <style>
+    .base { fill: #0D1117; }
+    .panel { fill: #161B22; }
+    .ink { fill: #E6EDF3; }
+    .muted { fill: #8B949E; }
+    .accent { fill: #00ADD8; }
+    .edge { stroke: #303B49; }
+    .signal { stroke: #00ADD8; }
+    .grid { stroke: #495D71; }
+    @media (prefers-color-scheme: light) {
+      .base { fill: #F6F8FA; }
+      .panel { fill: #FFFFFF; }
+      .ink { fill: #0D1117; }
+      .muted { fill: #4B5663; }
+      .accent { fill: #006C87; }
+      .edge { stroke: #C5D1DB; }
+      .signal { stroke: #006C87; }
+      .grid { stroke: #7F9AAF; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="779" height="46" rx="10" class="base edge"/>
+  <path d="M22 23.5h329m78 0h329" fill="none" class="edge"/>
+  <path d="M377 18l6 5.5-6 5.5m11 0h13" fill="none" class="signal" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="23.5" r="2" class="accent"/>
+  <circle cx="758" cy="23.5" r="2" class="accent"/>
+</svg>
