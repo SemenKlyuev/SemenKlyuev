@@ -38,7 +38,7 @@ type Developer struct {
 }
 
 var me = Developer{
-    Name:  "SemenMS",
+    Name:  "Semen Klyuev",
     Focus: "Go Backend Development",
 
     Foundation: []string{
