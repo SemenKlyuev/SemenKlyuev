@@ -1,53 +1,210 @@
-![SemenKlyuev — Go Backend Developer. Beyond Abstractions. Go, Systems, Computer Science, Linux.](assets/banner.svg)
 
-Я Семён, бэкенд-разработчик на Go. Изучаю устройство Go, сетевое взаимодействие и конкурентное программирование, чтобы осознанно проектировать сервисы.
+<div align="center">
 
-## Избранные проекты
+# Привет, я Семён 👋
 
-### [grand-line.nvim](https://github.com/SemenKlyuev/grand-line.nvim)
+### Go Backend-разработчик
 
-Персональная конфигурация Neovim на Lua в эстетике One Piece. В проекте шесть палитр, файловая панель Thousand Sunny и статусная строка Log Pose. Установщик разворачивает конфигурацию в отдельном профиле Neovim.
+**Понимание технологий за пределами абстракций.**
 
-[![Интерфейс Grand Line в Neovim: файловая панель, редактор кода и галерея WANTED.](assets/projects/grand-line-editor.png)](https://github.com/SemenKlyuev/grand-line.nvim)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=00ADD8&center=true&vCenter=true&width=700&lines=Go+Backend+Developer;Systems+Programming;Computer+Science;Linux+%7C+Neovim)](https://git.io/typing-svg)
 
-## Обо мне
+![Go](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=00ADD8)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Neovim](https://img.shields.io/badge/Neovim-0D1117?style=for-the-badge&logo=neovim&logoColor=57A143)
+
+</div>
+
+---
+
+## 👨‍💻 Обо мне
+
+Я разработчик, специализирующийся на Backend-разработке на Go, с фундаментальной подготовкой в области программирования и Computer Science.
+
+Меня интересует не только использование современных технологий, но и понимание принципов их внутреннего устройства: от управления памятью и алгоритмов до сетевого взаимодействия и конкурентного программирования.
+
+Моя цель — создавать простое, надёжное, производительное и архитектурно обоснованное программное обеспечение.
 
 ```go
-var me = struct {
-    Name  string
-    Focus string
-    Env   string
-}{
-    Name:  "SemenKlyuev",
-    Focus: "Go Backend",
-    Env:   "Linux / Neovim",
+package main
+
+type Developer struct {
+    Name        string
+    Focus       string
+    Foundation  []string
+    Interests   []string
+    Environment string
+    Philosophy  string
+}
+
+var me = Developer{
+    Name:  "Semen Klyuev",
+    Focus: "Go Backend Development",
+
+    Foundation: []string{
+        "C",
+        "C++",
+        "Pascal",
+        "Computer Science",
+    },
+
+    Interests: []string{
+        "Systems Programming",
+        "Backend Architecture",
+        "Concurrent Programming",
+        "Algorithms & Data Structures",
+        "Network Programming",
+    },
+
+    Environment: "Linux / Neovim",
+    Philosophy:  "Simplicity. Reliability. Understanding.",
 }
 ```
 
-![Go](assets/tech/go.svg)
-![Linux](assets/tech/linux.svg)
-![Neovim](assets/tech/neovim.svg)
-![Git](assets/tech/git.svg)
-![Shell](assets/tech/shell.svg)
+## 🛠 Технологический стек
 
-Моя база — алгоритмы, структуры данных и классические языки программирования: C, C++ и Паскаль. Сейчас углубляюсь в рантайм Go и проектирование HTTP-сервисов.
+### Основной язык
 
-## Фундаментальная подготовка
+![Go](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=00ADD8)
 
-**Андрей Столяров, «Программирование: введение в профессию»**
+### Фундаментальные языки программирования
 
-Прочитал все три тома. Они сформировали мой подход к программированию как к инженерной дисциплине.
+![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![Pascal](https://img.shields.io/badge/Pascal-0D1117?style=for-the-badge&logoColor=E3B341)
 
-| Том | Книга |
-| :-- | :-- |
-| ![Том I](assets/books/volume-1.svg) | [Азы программирования](https://www.dmkpress.com/catalog/computer/programming/978-5-97060-945-3/) |
-| ![Том II](assets/books/volume-2.svg) | [Системы и сети](https://www.dmkpress.com/catalog/computer/programming/978-5-97060-946-0/) |
-| ![Том III](assets/books/volume-3.svg) | [Парадигмы](https://www.dmkpress.com/catalog/computer/programming/978-5-97060-947-7/) |
+### Инструменты и окружение
 
-## Инженерный подход
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Neovim](https://img.shields.io/badge/Neovim-0D1117?style=for-the-badge&logo=neovim&logoColor=57A143)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
 
-Разбираюсь в том, как работают инструменты под капотом, чтобы понимать их ограничения. Ценю простой код и предсказуемое поведение системы.
+## ⚙️ Направления профессионального развития
 
-Открыт к общению, участию в open source и предложениям по бэкенд-разработке.
+| Направление | Технологии и концепции |
+| :--- | :--- |
+| Backend-разработка | Go, HTTP, REST API, JSON |
+| Системное программирование | Память, процессы, системные вызовы |
+| Конкурентное программирование | Goroutines, Channels, Mutex |
+| Computer Science | Алгоритмы, структуры данных |
+| Сетевое программирование | TCP/IP, HTTP, сокеты |
+| Архитектура ПО | Модульность, надёжность, масштабируемость |
+| Инструменты разработки | Linux, Neovim, Git, Shell |
 
-![](assets/footer.svg)
+## 🚀 Избранные проекты
+
+### [Grand Line — The Pirate's Neovim](https://github.com/SemenKlyuev/grand-line.nvim)
+
+[![Repository](https://img.shields.io/badge/Repository-grand--line.nvim-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/SemenKlyuev/grand-line.nvim)
+
+Персональная конфигурация Neovim, вдохновлённая вселенной One Piece, объединяющая атмосферу манги и индивидуальное окружение для разработки.
+
+**Особенности проекта:**
+
+- Уникальный визуальный стиль.
+- Шесть цветовых палитр.
+- Интерфейс, вдохновлённый мангой One Piece.
+- Отдельный профиль Neovim.
+- Автоматизированная установка.
+- Документация на русском и английском языках.
+
+**Технологии:**
+
+![Lua](https://img.shields.io/badge/Lua-0D1117?style=flat-square&logo=lua&logoColor=7777FF)
+![Neovim](https://img.shields.io/badge/Neovim-0D1117?style=flat-square&logo=neovim&logoColor=57A143)
+![Shell](https://img.shields.io/badge/Shell-0D1117?style=flat-square&logo=gnubash&logoColor=4EAA25)
+
+[Подробнее о проекте →](https://github.com/SemenKlyuev/grand-line.nvim)
+
+## 📚 Фундаментальное образование
+
+Особое внимание уделяю фундаментальной информатике, классическим принципам программирования и пониманию внутреннего устройства вычислительных систем.
+
+### Андрей Столяров — «Программирование: введение в профессию»
+
+Полностью прочитал трёхтомник Андрея Викторовича Столярова, который сформировал мой подход к программированию как к инженерной дисциплине.
+
+| Литература | Статус |
+| :--- | :---: |
+| Программирование: введение в профессию. Том I | ✅ Прочитан |
+| Программирование: введение в профессию. Том II | ✅ Прочитан |
+| Программирование: введение в профессию. Том III | ✅ Прочитан |
+
+[Официальный сайт автора](http://stolyarov.info/)
+
+### Области фундаментального интереса
+
+- Алгоритмы и структуры данных.
+- Управление памятью.
+- Архитектура вычислительных систем.
+- Принципы работы операционных систем.
+- Структурное и процедурное программирование.
+- Системное программирование.
+- Сетевое взаимодействие.
+- Теоретические основы информатики.
+
+## 🎯 Что изучаю сейчас
+
+- Внутреннее устройство Go и его Runtime.
+- Конкурентное и параллельное программирование.
+- Проектирование Backend-сервисов.
+- Сетевое программирование.
+- Внутреннее устройство баз данных.
+- Оптимизацию производительности.
+- Распределённые системы.
+- Архитектуру программного обеспечения.
+
+## 🧠 Инженерная философия
+
+> Простота. Надёжность. Понимание.
+
+Я считаю, что профессиональное программирование начинается с понимания фундаментальных принципов, а не с механического использования готовых инструментов и фреймворков.
+
+В разработке придерживаюсь следующих принципов:
+
+- **Простота** — избегать неоправданной сложности.
+- **Надёжность** — создавать предсказуемые системы.
+- **Читаемость** — писать код, понятный другим разработчикам.
+- **Эффективность** — осознанно использовать вычислительные ресурсы.
+- **Понимание** — изучать механизмы, скрытые за абстракциями.
+- **Развитие** — непрерывно совершенствовать инженерные навыки.
+
+## 💻 Рабочее окружение
+
+```yaml
+environment:
+  operating_system: Linux
+  editor: Neovim
+  configuration: grand-line.nvim
+  version_control: Git
+  primary_language: Go
+  approach: Engineering
+```
+
+## 🤝 Сотрудничество
+
+Открыт к профессиональному общению, участию в Open Source проектах, обмену опытом и карьерным возможностям в области Backend-разработки.
+
+[![GitHub](https://img.shields.io/badge/GitHub-SemenKlyuev-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/SemenKlyuev)
+
+---
+
+<div align="center">
+
+### Beyond Abstractions
+
+*Понимать глубже. Проектировать осознанно. Создавать надёжно.*
+
+```go
+for {
+    learn()
+    build()
+    improve()
+}
+```
+
+![Profile Views](https://komarev.com/ghpvc/?username=SemenKlyuev&color=00ADD8&style=flat-square&label=Profile+Views)
+
+</div>
